@@ -30,3 +30,110 @@ ul{
 nav{
     margin-right: 344px;
 }
+.main-title{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+}
+.box {
+    width: 100%;
+    background-color: #2f303a;
+    padding: 100px 0;
+    text-align: center;
+}
+.main-button {
+    background-color: #2196f3;
+        color: white;
+        border: none;
+        padding: 15px 32px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 30px;
+}
+.features {
+    padding-top: 30px;
+}
+
+.features-container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.features {
+    padding-top: 30px;
+}
+
+.features-container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+}
+
+.features {
+    padding-top: 30px;
+}
+
+.features-container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.feature {
+    width: 270px;
+    flex-shrink: 0;
+}
+
+.feature h3 {
+    width: 270px;
+    height: 16px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    width: 270px;
+    height: 72px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    color: #757575;
+}
+.portfolio-title {
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    text-align: center;
+}
+.image-computer {
+    display: flex;
+    gap: 30px;
+    width: 370px;
+    height: 294px;
+    margin: 0 auto;
+    justify-content: center;
+}
+.image-phone {
+    display: flex;
+    gap: 30px;
+    width: 370px;
+    height: 294px;
+    margin: 0 auto;
+    justify-content: center;
+}
+.image-tablet {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 30px;
+    width: 370px;
+    height: 294px;
+}
